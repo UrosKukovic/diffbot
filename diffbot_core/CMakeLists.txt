@@ -27,7 +27,8 @@ ament_export_targets(export_diffbot_core HAS_LIBRARY_TARGET)
 
 if(BUILD_TESTING)
   find_package(ament_cmake_gtest REQUIRED)
-  # Add test file that includes ring_buffer.hpp if squigles come back in vscode
+  ament_add_gtest(test_ring_buffer test/test_ring_buffer.cpp)
+  target_link_libraries(test_ring_buffer diffbot_core::diffbot_core)
 endif()
 
 ament_package()
