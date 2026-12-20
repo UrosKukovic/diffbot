@@ -3,7 +3,7 @@
 A ~€50 differential-drive robot (ESP32, wheel encoders, IMU) with a ROS 2 / C++20 software stack:
 odometry, EKF sensor fusion, navigation and docking, first in Gazebo and then on real hardware.
 
-> **Status:** early development. The workspace skeleton exists; nothing runnable yet.
+> **Status:** early development. Core C++ library with unit tests; no ROS nodes or simulation yet.
 
 ## The question
 
