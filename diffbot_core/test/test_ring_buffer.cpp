@@ -1,5 +1,6 @@
-#include <gtest/gtest.h>
 #include "diffbot_core/ring_buffer.hpp"
+
+#include <gtest/gtest.h>
 
 TEST(RingBufferTest, ZeroCapacityThrows) {
     EXPECT_THROW(diffbot_core::RingBuffer<double>(0), std::invalid_argument);
