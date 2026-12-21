@@ -7,7 +7,11 @@ endif()
 
 find_package(ament_cmake REQUIRED)
 
-add_library(diffbot_core SHARED src/diff_drive.cpp)
+add_library(diffbot_core SHARED
+  src/diff_drive.cpp
+  src/odometry.cpp
+  src/angles.cpp
+)
 add_library(diffbot_core::diffbot_core ALIAS diffbot_core)
 
 target_compile_features(diffbot_core PUBLIC cxx_std_20)
@@ -31,8 +35,12 @@ if(BUILD_TESTING)
   find_package(ament_cmake_gtest REQUIRED)
   ament_add_gtest(test_ring_buffer test/test_ring_buffer.cpp)
   ament_add_gtest(test_diff_drive test/test_diff_drive.cpp)
+  ament_add_gtest(test_odometry test/test_odometry.cpp)
+  ament_add_gtest(test_angles test/test_angles.cpp)
   target_link_libraries(test_ring_buffer diffbot_core::diffbot_core)
   target_link_libraries(test_diff_drive diffbot_core::diffbot_core)
+  target_link_libraries(test_odometry diffbot_core::diffbot_core)
+  target_link_libraries(test_angles diffbot_core::diffbot_core)
 endif()
 
 ament_package()
