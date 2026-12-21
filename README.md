@@ -1,5 +1,7 @@
 # diffbot
 
+[![CI](https://github.com/UrosKukovic/diffbot/actions/workflows/ci.yml/badge.svg)](https://github.com/UrosKukovic/diffbot/actions/workflows/ci.yml)
+
 A ~€50 differential-drive robot (ESP32, wheel encoders, IMU) with a ROS 2 / C++20 software stack:
 odometry, EKF sensor fusion, navigation and docking, first in Gazebo and then on real hardware.
 
