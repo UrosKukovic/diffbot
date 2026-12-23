@@ -28,6 +28,14 @@ install(TARGETS diffbot_core EXPORT export_diffbot_core
   RUNTIME DESTINATION bin
 )
 
+add_executable(experiment_euler_vs_exact_arc
+  experiments/E1_euler_vs_exact_arc/main.cpp
+)
+
+target_link_libraries(experiment_euler_vs_exact_arc
+  PRIVATE diffbot_core::diffbot_core
+)
+
 # Lets other packages do find_package(diffbot_core) + diffbot_core::diffbot_core
 ament_export_targets(export_diffbot_core HAS_LIBRARY_TARGET)
 
