@@ -60,7 +60,7 @@ int main() {
         return 1;
     }
 
-    csv << "steps,euler_error_m,euler_x,euler_y,exact_arc_x,exact_arc_y\n";
+    csv << "steps,position_error,euler_x,euler_y,exact_arc_x,exact_arc_y\n";
 
     for (const int num_steps : steps) {
         const diffbot_core::BodyMotion motion{distance / num_steps, rotation / num_steps};

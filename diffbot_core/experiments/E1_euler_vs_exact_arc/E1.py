@@ -13,7 +13,7 @@ with csv_path.open(newline="") as f:
     reader = csv.DictReader(f)
     for row in reader:
         steps.append(int(row["steps"]))
-        errors.append(float(row["euler_error_m"]))
+        errors.append(float(row["position_error"]))
 
 plt.figure(figsize=(6, 4))
 plt.plot(steps, errors, marker="o", linewidth=2, label="position error")
